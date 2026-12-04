@@ -220,6 +220,11 @@ Streetlight: ON
 
 
 
+
+
+
+
+
 ## Working
 
 The potentiometer is used to simulate the operation of an **LDR light sensor**. It produces an analog voltage according to its position.
